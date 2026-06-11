@@ -1,0 +1,11 @@
+{
+  "_comment": "Connection-standard port declaration for this organ. `inputs` are the top-level keys decide() reads from `state`; `outputs` are the top-level keys decide() writes under its `output`. Every `type` is a key in the local types.json vocabulary. NOTE: decide() also accepts an optional `context` argument for orchestrator-contract compatibility, but consumes no `context` config keys today — there are no tuning knobs to declare. The DB query that selects which interviews to fetch (feedback theme packs, status filter, limit, unscoped) stays in the live spine and is not a port.",
+  "organ": "organ-ae-adapters-feedback-adapter",
+  "inputs": [
+    {"name": "interviews", "type": "array", "required": true}
+  ],
+  "outputs": [
+    {"name": "candidates", "type": "array"},
+    {"name": "skipped", "type": "array"}
+  ]
+}

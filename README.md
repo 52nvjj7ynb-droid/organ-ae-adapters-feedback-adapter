@@ -80,6 +80,22 @@ Skip reasons: `already_actioned`, `anonymous`, `no_description`, `malformed_row`
 7. Rank `started_at` DESC (newest feedback first); rows with no `started_at`
    sort last, deterministically.
 
+## Connection-standard ports
+
+`ports.json` declares the organ's `inputs` (top-level `state` keys `decide()`
+reads) and `outputs` (top-level keys it writes under `output`), each typed
+against the vocabulary in `types.json`. `check_ports.py` asserts in CI that
+the file parses, every type is in the vocabulary, and `decide()` reads/writes
+exactly the declared names.
+
+> **Note:** `types.json` is a **local mirror** of the orchestrator connection
+> standard. At authoring time the canonical vocabulary at
+> `Data-Flow-Advisory/orchestrator@feat/drift-gate/types.json` was unreachable
+> (HTTP 404 / no read access), so a conservative JSON-primitive vocabulary was
+> vendored to keep the conformance check self-contained and green. **Reconcile
+> the type names with the canonical `types.json` once it is readable** — update
+> `types.json` and `ports.json` in lockstep if a name differs.
+
 ## Usage
 
 ```bash
