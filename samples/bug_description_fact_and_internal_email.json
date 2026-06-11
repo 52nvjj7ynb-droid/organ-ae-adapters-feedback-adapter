@@ -1,0 +1,21 @@
+{
+  "state": {
+    "interviews": [
+      {
+        "id": 301,
+        "tenant_id": 6,
+        "summary": null,
+        "key_facts": [
+          {"theme": "sentiment", "fact": "frustrated"},
+          {"theme": "bug_description", "fact": "Traceback when saving a blueprint"}
+        ],
+        "has_user": true,
+        "user_email": "service@dataflow.internal",
+        "started_at": "2026-06-07T07:00:00"
+      }
+    ]
+  },
+  "context": {
+    "reason": "description falls back to the bug_description fact; the .internal email is suppressed so the bug directive renders (anonymous)"
+  }
+}

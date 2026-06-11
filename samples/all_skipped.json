@@ -1,0 +1,36 @@
+{
+  "state": {
+    "interviews": [
+      {
+        "id": 201,
+        "tenant_id": 6,
+        "summary": "Login is broken",
+        "key_facts": [{"theme": "action_taken", "fact": "fixed in PR #999"}],
+        "has_user": true,
+        "user_email": "carol@acme.com",
+        "started_at": "2026-06-08T09:00:00"
+      },
+      {
+        "id": 202,
+        "tenant_id": 6,
+        "summary": "Something feels off",
+        "key_facts": [],
+        "has_user": false,
+        "user_email": null,
+        "started_at": "2026-06-08T10:00:00"
+      },
+      {
+        "id": 203,
+        "tenant_id": 6,
+        "summary": "",
+        "key_facts": [],
+        "has_user": true,
+        "user_email": "dave@acme.com",
+        "started_at": "2026-06-08T11:00:00"
+      }
+    ]
+  },
+  "context": {
+    "reason": "actioned (201), anonymous (202), and no-description (203) are all skipped"
+  }
+}

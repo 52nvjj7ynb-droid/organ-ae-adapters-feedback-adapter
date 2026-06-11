@@ -1,0 +1,27 @@
+{
+  "state": {
+    "interviews": [
+      {
+        "id": 101,
+        "tenant_id": 6,
+        "summary": "The CSV export crashes with an error every time I click it",
+        "key_facts": [],
+        "has_user": true,
+        "user_email": "alice@acme.com",
+        "started_at": "2026-06-09T08:30:00"
+      },
+      {
+        "id": 102,
+        "tenant_id": 6,
+        "summary": "It would be nice to have a dark mode for the dashboard",
+        "key_facts": [],
+        "has_user": true,
+        "user_email": "bob@acme.com",
+        "started_at": "2026-06-10T14:00:00"
+      }
+    ]
+  },
+  "context": {
+    "reason": "one bug routes to Dev, one feature routes to Sam; newer (id 102) ranks first"
+  }
+}
